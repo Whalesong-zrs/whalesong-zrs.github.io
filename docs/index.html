@@ -2,57 +2,70 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ruisi Zhao (赵睿思) · Zhejiang University</title>
 <style>
-@font-face{font-family:Outfit;src:url(outfit-variable.woff2)}
-*{box-sizing:border-box}html{scroll-padding-top:80px}body{margin:0;color:#24364a;font:16px/1.55 Outfit,Arial,sans-serif;background:#eef6ff}
-body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#f4faffb5,#f6fbffeb),url(clouds.jpg) center top/cover}
-a{color:#075ba6;text-decoration:none}a:hover{text-decoration:underline}
-header{position:sticky;top:0;z-index:1;background:#ffffffed;border-bottom:1px solid #d3e2ef}
-nav,main,footer{max-width:1160px;margin:auto;padding:0 4%}nav{display:flex;align-items:center;gap:25px;height:64px;font-size:15px}nav a{color:#223c57}nav a:first-child{margin-right:auto;font-size:19px;font-weight:600}
-main{display:grid;grid-template-columns:210px 1fr;gap:5%;padding-top:44px}
-aside{position:sticky;top:108px;align-self:start}img{width:165px;border-radius:50%;border:5px solid white;box-shadow:0 3px 16px #18376421}
-h1,h2,h3{margin:0;color:#152f4e;line-height:1.25;font-weight:600}
-h1{font-size:26px;margin:14px 0 6px}h1 span{font:500 19px system-ui}aside p{margin:0 0 18px}aside a{display:block;margin:7px 0;font-size:15px}
-h2{font-size:24px;margin-bottom:15px;border-bottom:1px solid #b6cce0;padding-bottom:8px}
-section{margin-bottom:34px}p{margin:8px 0}article{background:#ffffffea;border:1px solid #d4e3f0;border-radius:14px;padding:18px 21px;margin:13px 0}
-h3{font-size:19px}article h3{margin:10px 0 6px}article h3 a{color:#173754}article p,.item p{font-size:15px;color:#42586f;margin:5px 0 0}
-.tag{display:inline-block;font-size:13px;line-height:23px;background:#e4efff;color:#125898;border-radius:5px;font-weight:600;padding:0 9px}
-.links{float:right;font-size:14px;font-weight:500}b{font-weight:600;color:#162f4d}
-.item{margin-left:6px;padding:0 0 21px 20px;border-left:2px solid #98bde1;position:relative}
-.item:before{content:"";position:absolute;top:6px;left:-6px;background:#216fb9;width:10px;height:10px;border-radius:50%}
-.item:last-child{padding-bottom:0}time{float:right;color:#375c80;font-size:14px}
-footer{padding-bottom:25px;color:#456381;font-size:13px}
-@media(max-width:780px){main{display:block;padding:22px 5%}aside{position:static;margin-bottom:30px;display:flow-root}img{float:left;width:24%;margin:5px 16px 18px 0}h1{margin-top:0;font-size:22px}aside p{margin-bottom:5px;font-size:14px}aside a{display:inline-block;margin:0 10px 0 0;font-size:13px}nav{gap:0;justify-content:space-between;font-size:13px;height:52px}nav a:first-child{display:none}time{display:block;float:none}article{padding:15px}h3{font-size:18px}h2{font-size:22px}}
-@media print{header,body:before,footer{display:none}main{display:block;padding:0}aside{position:static}img{float:right;width:90px}article,.item{break-inside:avoid}h2{break-after:avoid}}
+*{box-sizing:border-box}html{scroll-padding-top:5em}body{margin:0;color:#494e50;background:white;font:clamp(16px,1.11vw,22px)/1.5 "Trebuchet MS",Arial,sans-serif}
+a{color:#214b85;text-underline-offset:2px}a:hover{color:#0075ba}
+header{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid #f2f3f3}
+nav,main,footer{width:93%;max-width:1860px;margin:auto}
+nav{display:flex;gap:2em;align-items:center;white-space:nowrap;overflow:auto;height:3.5em;width:94%}
+nav a,aside a{color:inherit;text-decoration:none}nav a{color:#777d82}nav a:first-child{font-weight:bold;margin-right:2em}
+main{display:grid;grid-template-columns:16% 1fr;gap:5.2%;margin-top:1.55em}
+aside{align-self:start;position:sticky;top:5em;padding-top:1em;max-height:calc(100vh - 5em);overflow:auto}
+aside img{width:88%;display:block;border-radius:50%;border:1px solid #f2f3f3;padding:.32em}
+h1,h2{font-size:1.4em;line-height:1.3;margin:.45em 0}h1 span{font:500 .75em system-ui;white-space:nowrap}
+p{margin:0 0 .55em}aside p{margin-bottom:1.25em}
+aside a,aside div{display:flex;align-items:center;gap:.42em;margin:.74em 0}
+svg{width:1.12em;height:1.12em;fill:currentColor;flex:none}
+section{margin-bottom:1.38em}h2{border-bottom:1px solid #f2f3f3;padding-bottom:.42em;margin:0 0 .55em}
+ul{padding-left:2em;margin:.7em 0}li{margin:.5em 0}li i{margin-right:.5em}
+article{display:grid;grid-template-columns:40% 1fr;gap:3%;align-items:center;padding:1.9em 0 1.2em}
+figure{position:relative;margin:0;box-shadow:3px 3px 8px #0004}figure img{display:block;width:100%}
+figcaption{position:absolute;top:.55em;left:-.5em;background:#063d94;color:white;font-size:.8em;padding:0 1.3em;line-height:1.5}
+h3{font:inherit;margin:0 0 .5em}article p:last-child{margin:0}.item{margin:1em 0 1.6em}.item h3{font-weight:bold}time{float:right;color:#60686d;font-style:italic}
+footer{padding:2em 0;color:#777;font-size:.8em;border-top:1px solid #eee}
+@media(max-width:1050px){main{grid-template-columns:21% 1fr;gap:4%}nav{gap:1.4em}nav a:first-child{margin:0}aside div{font-size:.9em}}
+@media(max-width:760px){main{display:block;width:91%;margin-top:1em}aside{position:static;padding:0;overflow:visible;max-height:none;margin-bottom:1.6em;display:flow-root}aside img{float:left;width:26%;max-width:120px;margin-right:1em}aside p{margin:0 0 .3em}aside .bio,aside div{display:none}aside a{display:inline-flex;margin:.2em .75em 0 0;font-size:.9em}article{display:block;padding:1em 0}figure{margin:0 0 1.2em}time{float:none;display:block;font-size:.9em}html{scroll-padding-top:102px}nav{font-size:14px;height:auto;flex-wrap:wrap;gap:6px 15px;padding:9px 0}h1{margin:.15em 0}li{margin:.8em 0}}
+figure button{display:block;width:100%;padding:0;background:white;border:0;cursor:zoom-in}figcaption{pointer-events:none}dialog{border:0;padding:1em;max-width:95vw}dialog::backdrop{background:#16212aba}dialog img{display:block;max-width:88vw;max-height:78vh}dialog button{float:right;background:white;border:0;font-size:1em;padding:0 0 .6em;cursor:pointer}
 </style></head>
-<body id="home"><header><nav><a href="#home">Ruisi Zhao</a><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a></nav></header>
+<body id="home"><header><nav><a href="#home">Homepage</a><a href="#about">About Me</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#awards">Honors and Awards</a><a href="#education">Education</a><a href="#experience">Internships</a></nav></header>
 <main><aside><img src="ruisi.jpg" alt="Ruisi Zhao"><h1>Ruisi Zhao <span lang="zh">赵睿思</span></h1>
-<p>Ph.D. Student in AI<br>Zhejiang University</p>
-<a href="mailto:zhaors00@zju.edu.cn">zhaors00@zju.edu.cn</a><a href="https://github.com/Whalesong-zrs">GitHub ↗</a></aside>
-<div><section id="about"><h2>About Me</h2>
-<p>I am a Ph.D. student in the College of Artificial Intelligence at Zhejiang University, advised by Prof. Yi Yang. My research focuses on reinforcement learning for multimodal agents and 3D generation.</p>
-<p>I study how AI systems can help people edit videos and create 3D content. My recent work explores how agents select and arrange video clips, and how a sketch can guide the creation of an animation-ready 3D model.</p></section>
-<section id="research"><h2>Selected Publications</h2>
-<article><span class="tag">KDD 2027 · Accepted</span><h3>RoughCut-Bench: A Benchmark for Automatic Video Rough-Cut with VLMs</h3>
-<p><b>Research conducted during my internship at ByteDance.</b></p><p>We evaluate how vision-language models select clips, arrange them into a rough cut and clean up transcripts. The benchmark includes 831 videos, 1,476 highlight annotations and 84 transcript cleanup examples.</p></article>
-<article><span class="tag">ICLR 2026</span><span class="links"><a href="https://openreview.net/pdf/7c6b0929952b73fbf689afe9b2ebe8486509a236.pdf">Paper ↗</a> &nbsp; <a href="https://github.com/Whalesong-zrs/Stroke3D">Code ↗</a></span>
-<h3>Stroke3D: Lifting 2D Strokes into Rigged 3D Model via Latent Diffusion Models</h3>
-<p><b>Ruisi Zhao</b>, Haoren Zheng, Zongxin Yang, Hehe Fan, Yi Yang</p>
-<p>Stroke3D turns a sketch and a text prompt into a textured 3D mesh with a skeleton that controls how the model moves.</p></article>
-<article><span class="tag">IEEE TIP 2026</span><span class="links"><a href="https://doi.org/10.1109/TIP.2026.3756568">Paper ↗</a></span>
-<h3>OMINI: Towards Consistent 3D Object Manipulation via Generative Texturing and Adaptive Lighting</h3>
-<p><b>Ruisi Zhao</b>, Zechuan Zhang, Zongxin Yang, Yi Yang</p>
-<p>OMINI reconstructs objects for 3D editing, preserving their appearance and adapting shadows and lighting to the scene.</p></article>
-<article><span class="tag">AAAI 2024</span><span class="links"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/28582/29132">Paper ↗</a></span>
-<h3>Towards Fine-Grained HBOE with Rendered Orientation Set and Laplace Smoothing</h3>
-<p><b>Ruisi Zhao</b>, Mingming Li, Zheng Yang, Binbin Lin, Xiaohui Zhong, Xiaobo Ren, Deng Cai, Boxi Wu</p>
-<p>We use synthetic images and smooth orientation labels to estimate which direction a person is facing, even for angles rarely seen in training data.</p></article></section>
-
-<section id="experience"><h2>Research Experience</h2>
+<p>Zhejiang University</p><p class="bio">Ph.D. student working on reinforcement learning for AI agents and 3D generation.</p>
+<div><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 23Q4 13 4 9A8 8 0 1 1 20 9Q20 13 12 23M9 9a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg>Hangzhou, China</div>
+<a href="mailto:zhaors00@zju.edu.cn"><svg viewBox="0 0 24 24"><path d="M1 4h22v2L12 14 1 6zm0 4 11 8 11-8v12H1z"/></svg>Email</a>
+<a href="https://github.com/Whalesong-zrs"><svg viewBox="0 0 24 24"><path d="M12 .5A12 12 0 0 0 8 23.8c.6.1.8-.3.8-.6v-2.3c-3.4.8-4.1-1.4-4.1-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.8 1.3 3.5 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.4-5.5-6a4.6 4.6 0 0 1 1.2-3.3c-.1-.3-.5-1.6.1-3.3 0 0 1-.4 3.4 1.3 2-.6 4.3-.6 6.3 0 2.3-1.7 3.3-1.3 3.3-1.3.7 1.7.3 3 .2 3.3a4.6 4.6 0 0 1 1.2 3.3c0 4.6-2.8 5.7-5.5 6 .5.4.8 1.2.8 2.3v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 .5"/></svg>GitHub</a></aside>
+<div><section id="about">
+<p>Hi! I am a Ph.D. student in the College of Artificial Intelligence at Zhejiang University, advised by <a href="https://reler.net/people/yi_yang/index.html">Prof. Yi Yang</a>. Before joining the Ph.D. program, I studied software engineering at the State Key Lab of CAD&amp;CG at Zhejiang University.</p>
+<p>My research interests include <b>reinforcement learning for multimodal agents</b>, <b>video editing</b> and <b>3D generation</b>. I study how AI systems can help people turn raw footage into a rough cut or a sketch into an animation-ready 3D model.</p>
+<p>During my internship at ByteDance, I worked on <a href="#roughcut">RoughCut-Bench</a>, a benchmark for evaluating how vision-language models select and arrange video clips.</p></section>
+<section id="news"><h2>🔥 News</h2><ul>
+<li><i>2026:</i> 🎉 RoughCut-Bench, my work at ByteDance, was accepted at KDD 2027!</li>
+<li><i>2026:</i> 🎉 OMINI was published in IEEE Transactions on Image Processing.</li>
+<li><i>2026:</i> 🎉 Stroke3D was accepted at ICLR 2026.</li>
+<li><i>2025.12:</i> I joined the Intelligent Creation team at ByteDance as a research intern.</li>
+<li><i>2024.07:</i> I started my Ph.D. at Zhejiang University.</li>
+<li><i>2024:</i> 🎉 Our paper on human body orientation estimation appeared at AAAI 2024.</li>
+</ul></section>
+<section id="publications"><h2>📝 Selected Publications</h2>
+<article id="roughcut"><figure><button type="button" aria-label="Enlarge roughcut figure"><img src="roughcut.jpg" alt="RoughCut-Bench: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models — method overview"></button><figcaption>KDD 2027</figcaption></figure><div><h3><a href="#roughcut" class="preview" title="View benchmark overview">RoughCut-Bench: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models</a></h3><p><b>Ruisi Zhao</b>, You Li, Sihan Chen, Aosong Cheng, Chixiang Ma, Sen Pei, Zhen Yang, Hehe Fan, Dongliang He, Yi Yang</p><p>Developed during my internship at <b>ByteDance</b>, RoughCut-Bench evaluates clip selection, temporal editing and transcript cleanup across 831 videos.</p></div></article>
+<article id="stroke"><figure><button type="button" aria-label="Enlarge stroke figure"><img src="stroke.jpg" alt="Stroke3D: Lifting 2D Strokes into Rigged 3D Model via Latent Diffusion Models — method overview"></button><figcaption>ICLR 2026</figcaption></figure><div><h3><a href="https://openreview.net/pdf/7c6b0929952b73fbf689afe9b2ebe8486509a236.pdf">Stroke3D: Lifting 2D Strokes into Rigged 3D Model via Latent Diffusion Models</a></h3><p><b>Ruisi Zhao</b>, Haoren Zheng, Zongxin Yang, Hehe Fan, Yi Yang</p><p> <b><a href="https://github.com/Whalesong-zrs/Stroke3D">Code</a></b> Stroke3D turns a sketch and a text prompt into a textured 3D mesh with a skeleton that controls how the model moves.</p></div></article>
+<article id="omini"><figure><button type="button" aria-label="Enlarge omini figure"><img src="omini.jpg" alt="OMINI: Towards Consistent 3D Object Manipulation via Generative Texturing and Adaptive Lighting — method overview"></button><figcaption>IEEE TIP 2026</figcaption></figure><div><h3><a href="https://doi.org/10.1109/TIP.2026.3756568">OMINI: Towards Consistent 3D Object Manipulation via Generative Texturing and Adaptive Lighting</a></h3><p><b>Ruisi Zhao</b>, Zechuan Zhang, Zongxin Yang, Yi Yang</p><p>OMINI reconstructs objects for 3D editing, preserving their appearance and adapting shadows and lighting to the scene.</p></div></article>
+<article id="hboe"><figure><button type="button" aria-label="Enlarge hboe figure"><img src="hboe.jpg" alt="Towards Fine-Grained HBOE with Rendered Orientation Set and Laplace Smoothing — method overview"></button><figcaption>AAAI 2024</figcaption></figure><div><h3><a href="https://ojs.aaai.org/index.php/AAAI/article/download/28582/29132">Towards Fine-Grained HBOE with Rendered Orientation Set and Laplace Smoothing</a></h3><p><b>Ruisi Zhao</b>, Mingming Li, Zheng Yang, Binbin Lin, Xiaohui Zhong, Xiaobo Ren, Deng Cai, Boxi Wu</p><p>We use synthetic images and smooth orientation labels to estimate which direction a person is facing, even for angles rarely seen in training data.</p></div></article>
+</section><section id="awards"><h2>🏆 Honors and Awards</h2><ul><li><i>2022:</i> Outstanding Graduate of Sichuan Province</li><li><i>2022:</i> Outstanding Graduate of UESTC</li></ul></section><section id="education"><h2>🎓 Education</h2>
+<div class="item"><time>Jul 2024 – Present</time><h3>Zhejiang University</h3><p>Ph.D. in Artificial Intelligence, in progress · Advisor: Prof. Yi Yang</p></div>
+<div class="item"><time>Sep 2022 – Jul 2024</time><h3>Zhejiang University</h3><p>Graduate studies in Software Engineering · Transferred to the Ph.D. program</p><p>State Key Lab of CAD&amp;CG · Advisors: Prof. Xiaofei He and Prof. Deng Cai</p></div>
+<div class="item"><time>Sep 2018 – Jun 2022</time><h3>University of Electronic Science and Technology of China</h3><p>Bachelor’s degree in Software Engineering · Ranked 2nd of 74 · GPA 3.90/4.00</p></div></section><section id="experience"><h2>💼 Internships</h2>
 <div class="item"><time>Dec 2025 – Aug 2026</time><h3>ByteDance</h3><p><b>Research Intern · Intelligent Creation</b></p>
 <p>I worked on RoughCut-Bench, accepted at KDD 2027, and developed metrics for evaluating how multimodal agents edit videos. I also studied how limited context and differences between training and inference affect long-form video generation.</p></div>
 <div class="item"><time>2022 – 2024</time><h3>Feibu Technology</h3><p><b>Perception Intern</b></p><p>I built a Blender pipeline to render pedestrians from controlled viewpoints and integrated a body orientation estimator into the autonomous driving perception system.</p></div></section>
-<section id="education"><h2>Education</h2>
-<div class="item"><time>Jul 2024 – Present</time><h3>Zhejiang University</h3><p>Ph.D. in Artificial Intelligence, in progress · Advisor: Prof. Yi Yang</p></div>
-<div class="item"><time>Sep 2022 – Jul 2024</time><h3>Zhejiang University</h3><p>Graduate studies in Software Engineering · Transferred to the Ph.D. program</p><p>State Key Lab of CAD&amp;CG · Advisors: Prof. Xiaofei He and Prof. Deng Cai</p></div>
-<div class="item"><time>Sep 2018 – Jun 2022</time><h3>University of Electronic Science and Technology of China</h3><p>Bachelor’s degree in Software Engineering · Ranked 2nd of 74 · GPA 3.90/4.00</p><p>Outstanding Graduate of Sichuan Province and UESTC</p></div></section></div></main>
-<footer>© Ruisi Zhao · Adapted from <a href="https://github.com/WD7ang/WD7ang.github.io">Weidong Tang’s homepage</a></footer></body></html>
+</div></main>
+<footer>© Ruisi Zhao · Adapted from <a href="https://github.com/WD7ang/WD7ang.github.io">Weidong Tang’s homepage</a></footer><dialog><form method="dialog"><button>Close ×</button></form><img alt="Expanded paper figure"></dialog>
+<script>
+const modal=document.querySelector('dialog');
+document.querySelectorAll('figure button,.preview').forEach(el=>el.onclick=e=>{
+ e.preventDefault();
+ const image=el.closest('article').querySelector('img');
+ modal.querySelector('img').src=image.src;
+ modal.querySelector('img').alt=image.alt;
+ modal.showModal();
+});
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+</script></body></html>
