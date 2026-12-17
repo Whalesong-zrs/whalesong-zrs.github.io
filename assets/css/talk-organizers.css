@@ -1,0 +1,88 @@
+.talk-entry {
+  display: flex;
+  align-items: center;
+  column-gap: 1em;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-inline-start: 3px solid #234864;
+  background: var(--home-row-fill, linear-gradient(90deg, #f6f7f8, #fbfcfd));
+}
+.talk-entry + .talk-entry { margin-block-start: 10px; }
+.talk-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.talk-body :is(.page__title, .archive__item-title, .talk-title) { margin: 0; text-wrap: balance; }
+.talk-date {
+  flex: none;
+  text-align: end;
+  color: var(--home-muted, var(--cv-muted, #3f4d60));
+  font-size: .875em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.talk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4em .75em;
+  margin-top: .45em;
+  font-size: .9em;
+  line-height: 1.4;
+}
+.talk-organizers {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 7px 3px 10px;
+  border: 1px solid #aebfce;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.talk-organizers-label { margin-right: 4px; font-weight: 600; }
+.talk-organizer {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+.talk-entry .talk-organizer img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  object-fit: contain;
+}
+.talk-organizer[href]:hover img { transform: scale(1.1); }
+.talk-content { margin-top: 1.25em; }
+.talk-content h2 { scroll-margin-top: 5rem; }
+.talk-content p { max-width: 68ch; text-wrap: pretty; }
+.talk-links {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+}
+.talk-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  color: var(--cv-venue, #005eaf);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.talk-links a:hover { text-decoration-thickness: 2px; }
+.talk-actions a:focus-visible { outline: 2px solid #204967; outline-offset: 2px; }
+@media screen and (max-width: 560px) {
+  .talk-entry { flex-direction: column; align-items: stretch; row-gap: 5px; }
+  .talk-actions { font-size: 13px; gap: 6px 9px; }
+  .talk-organizers { gap: 2px; padding-inline: 8px 5px; }
+}
+@media print {
+  .talk-entry { padding-block: 5px; }
+  .talk-organizers { gap: 5px; padding: 3px 7px; border-radius: 5px; }
+  .talk-organizer, .talk-entry .talk-organizer img { width: 1.5em; height: 1.5em; }
+  .talk-links a { min-height: 0; }
+}
